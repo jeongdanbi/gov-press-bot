@@ -1326,7 +1326,6 @@
     "nts:156791055"
   ],
   "molit": [
-    "molit:156766177",
     "molit:156766226",
     "molit:148966404",
     "molit:156766335",
@@ -1825,7 +1824,8 @@
     "molit:156791099",
     "molit:156791140",
     "molit:156791234",
-    "molit:156791225"
+    "molit:156791225",
+    "molit:156791271"
   ],
   "mss": [
     "mss:148962424",
@@ -2778,7 +2778,8 @@
     "mois:156791152",
     "mois:156791150",
     "mois:156791148",
-    "mois:156791183"
+    "mois:156791183",
+    "mois:156791269"
   ],
   "kostat": [
     "kostat:156785657",
@@ -3527,6 +3528,16 @@
     "seoul:a8dd4deb09a24dc2",
     "seoul:c7586d822bda3dc3",
     "seoul:f6f79feacbe1d819",
-    "seoul:2f5677c29ecbe402"
+    "seoul:2f5677c29ecbe402",
+    "seoul:c60a54d9acd7303c",
+    "seoul:a3d23dce525dbfe7",
+    "seoul:1cc8292eb926442e",
+    "seoul:e0c6be1fe9e532d4",
+    "seoul:2a1c2169430b3963",
+    "seoul:d7fbe6a12d1776bc",
+    "seoul:3a65a34fd6e3fd01",
+    "seoul:019a12b59e5571dc",
+    "seoul:8ec35e339280af36",
+    "seoul:20c10361c188b6fe"
   ]
 }
