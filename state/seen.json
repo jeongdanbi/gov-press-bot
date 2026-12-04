@@ -2533,7 +2533,9 @@
     "mohw:156792142",
     "mohw:156792212",
     "mohw:156792326",
-    "mohw:156792325"
+    "mohw:156792325",
+    "mohw:156792358",
+    "mohw:156792357"
   ],
   "moel": [
     "moel:156785826",
@@ -2899,7 +2901,8 @@
     "mois:156791944",
     "mois:156792107",
     "mois:156792071",
-    "mois:156792218"
+    "mois:156792218",
+    "mois:156792350"
   ],
   "kostat": [
     "kostat:156785657",
@@ -3110,7 +3113,8 @@
     "bok:7544c90939d9d756",
     "bok:0c2f09bdbd0c8955",
     "bok:6e148affceb3fe38",
-    "bok:c587b068a3ec2cd8"
+    "bok:c587b068a3ec2cd8",
+    "bok:4610f2ebd1d3e749"
   ],
   "fss": [
     "fss:40e08c98179f977c",
@@ -3271,7 +3275,8 @@
     "fss:8989209d19d67aaa",
     "fss:259245c12be93007",
     "fss:9f89bcb1e6597633",
-    "fss:51bfccf33ef21005"
+    "fss:51bfccf33ef21005",
+    "fss:d70820df7ecd2c0b"
   ],
   "seoul": [
     "seoul:21018158ba47c555",
@@ -3772,6 +3777,7 @@
     "seoul:6c9cf3e66c3e4d3a",
     "seoul:45a433c38e5e1755",
     "seoul:901eb383bc7ea4b3",
-    "seoul:7ff06176f8ba52a0"
+    "seoul:7ff06176f8ba52a0",
+    "seoul:d97cc428e5a79a9b"
   ]
 }
