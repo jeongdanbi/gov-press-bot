@@ -1359,8 +1359,6 @@
     "nts:156792397"
   ],
   "molit": [
-    "molit:156767097",
-    "molit:148966761",
     "molit:156767065",
     "molit:156767054",
     "molit:156767034",
@@ -1858,7 +1856,9 @@
     "molit:156792535",
     "molit:156792534",
     "molit:156792600",
-    "molit:156792667"
+    "molit:156792667",
+    "molit:156792709",
+    "molit:156792710"
   ],
   "mss": [
     "mss:148962343",
@@ -2546,7 +2546,9 @@
     "mohw:156792402",
     "mohw:156792516",
     "mohw:156792515",
-    "mohw:156792590"
+    "mohw:156792590",
+    "mohw:156792717",
+    "mohw:156792688"
   ],
   "moel": [
     "moel:156785826",
@@ -2932,7 +2934,9 @@
     "mois:156792567",
     "mois:156792565",
     "mois:156792563",
-    "mois:156792604"
+    "mois:156792604",
+    "mois:156792719",
+    "mois:156792699"
   ],
   "kostat": [
     "kostat:156785657",
@@ -3028,7 +3032,8 @@
     "mogef:156792163",
     "mogef:156792399",
     "mogef:156792393",
-    "mogef:156792517"
+    "mogef:156792517",
+    "mogef:156792683"
   ],
   "bok": [
     "bok:67d43b32b7a68271",
@@ -3326,13 +3331,6 @@
     "fss:64db035ca8854874"
   ],
   "seoul": [
-    "seoul:bae4511b1858cbf6",
-    "seoul:4509c1207246b480",
-    "seoul:2321bf38af3cdc92",
-    "seoul:5c24f3cbf803aca3",
-    "seoul:7a4fa7bdbcb9132c",
-    "seoul:fd4fec317480c467",
-    "seoul:9879e491921fccdc",
     "seoul:7dcfdffe9ce4cffd",
     "seoul:552d1e291e3338b5",
     "seoul:8a2fe3e866833682",
@@ -3825,6 +3823,13 @@
     "seoul:a700c3fc7a19e348",
     "seoul:d77b3f28fdfd0f8a",
     "seoul:30c12d226afd3d96",
-    "seoul:81484ff2d5e69d08"
+    "seoul:81484ff2d5e69d08",
+    "seoul:3390ca2b72e4b02a",
+    "seoul:d8103f13b5d3d917",
+    "seoul:264c0dd03c641e1e",
+    "seoul:3bf86d2fe09dbd79",
+    "seoul:896347e45888a649",
+    "seoul:07aa0c853a92c4be",
+    "seoul:5bfb573eaf4b7936"
   ]
 }
