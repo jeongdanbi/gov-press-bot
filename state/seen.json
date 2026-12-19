@@ -3158,7 +3158,8 @@
     "mois:156794415",
     "mois:156794443",
     "mois:156794441",
-    "mois:156794501"
+    "mois:156794501",
+    "mois:156794572"
   ],
   "kostat": [
     "kostat:156785657",
@@ -3620,7 +3621,6 @@
     "fss:e233f1fdc51f57d3"
   ],
   "seoul": [
-    "seoul:18b6863ea55061d5",
     "seoul:46be6435db2d7505",
     "seoul:79be974dbf601340",
     "seoul:72ab201fa6764d3b",
@@ -4119,6 +4119,7 @@
     "seoul:572644bf993da78b",
     "seoul:c397aa14d02c07c2",
     "seoul:5ec5393b56c681c7",
-    "seoul:b308e35da9486370"
+    "seoul:b308e35da9486370",
+    "seoul:1c73358b3f219933"
   ]
 }
